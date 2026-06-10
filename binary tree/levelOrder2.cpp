@@ -50,7 +50,7 @@ void levelOrderTraversal(Node* root){
     if (front == NULL) {
         cout << endl;
         q.push(NULL);
-    
+
     }
     else{
         //valid node wala case
